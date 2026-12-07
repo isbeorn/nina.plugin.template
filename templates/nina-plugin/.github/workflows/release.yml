@@ -45,7 +45,7 @@ jobs:
           PLUGIN_REPOSITORY: ${{ github.repository }}
         run: ./build/Verify-ReleaseArtifacts.ps1 -Directory release -Tag $env:RELEASE_TAG -Repository $env:PLUGIN_REPOSITORY
       - name: Publish verified assets
-        uses: softprops/action-gh-release@efb35369e0ad2afab669f228072c1b0d510eae64 # v3.0.3
+        uses: softprops/action-gh-release@88b783939ccdbabad21b9a37510aed7fad5f2e60 # v3.0.5
         with:
           files: release/*
           fail_on_unmatched_files: true
